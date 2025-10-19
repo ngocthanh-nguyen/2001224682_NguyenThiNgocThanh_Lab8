@@ -1,0 +1,1 @@
+This archive DOES NOT include vendor/ (cannot be downloaded here). Run setup.sh or setup.bat which will run 'composer install' on your machine to create vendor/ and then start the server.
